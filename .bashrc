@@ -134,3 +134,4 @@ apply_dotfiles() {
 }
 
 alias dot='apply_dotfiles'
+alias lg='lazygit'
