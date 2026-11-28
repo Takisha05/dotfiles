@@ -1,0 +1,22 @@
+[opener]
+open = [
+  { run = "xdg-open %s1", desc = "Open", spread = true },
+]
+
+edit = [
+  { run = "$EDITOR %s", desc = "Edit", block = true, for = "unix" },
+]
+
+play = [
+	{ run = "showtime %s", desc = "Play" },
+]
+
+[plugin]
+prepend_previewers = [
+  { mime = "video/*", run = "video" },
+]
+
+[open]
+prepend_rules = [
+    { mime = "text/html", use = ["open", "edit"] },
+]
