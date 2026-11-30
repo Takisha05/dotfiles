@@ -135,3 +135,5 @@ apply_dotfiles() {
 
 alias dot="apply_dotfiles"
 alias lg="lazygit"
+
+eval "$(keychain -q --eval id_ed25519)"
