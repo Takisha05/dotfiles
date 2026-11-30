@@ -9,6 +9,9 @@ start = [ "clock", "media" ]
     middle = "exec niri msg action close-window"
     right = "exec niri msg action maximize-column"
 
+[shell.screenshot]
+directory = "~/Pictures/Screenshots"   
+
 [battery]
 warning_threshold = 20
 

@@ -8,15 +8,15 @@ find_keyword = { fg = "#ffb4ab", bold = true, italic = true, underline = true }
 find_position = { fg = "#ffb4ab", bold = true, italic = true }
 
 # Marker
-marker_copied = { fg = "#a06800", bg = "#a06800" }
-marker_cut = { fg = "#a06800", bg = "#a06800" }
+marker_copied = { fg = "#9d6700", bg = "#9d6700" }
+marker_cut = { fg = "#9d6700", bg = "#9d6700" }
 marker_marked = { fg = "#ffb4ab", bg = "#ffb4ab" }
-marker_selected = { fg = "#ffb956", bg = "#ffb956" }
+marker_selected = { fg = "#fdba57", bg = "#fdba57" }
 
 # Count
-count_copied = { fg = "#fffaf9", bg = "#a06800" }
-count_cut = { fg = "#fffaf9", bg = "#a06800" }
-count_selected = { fg = "#690000", bg = "#ffb956" }
+count_copied = { fg = "#fff7f2", bg = "#9d6700" }
+count_cut = { fg = "#fff7f2", bg = "#9d6700" }
+count_selected = { fg = "#690000", bg = "#fdba57" }
 
 # Border
 border_style  = { fg = "#ffb4a8" }
@@ -38,10 +38,10 @@ progress_error = { fg = "#ffb4ab", bg = "#200e0c" }
 
 # Permissions
 perm_type = { fg = "#ffb4a8" }
-perm_write = { fg = "#ffb956" }
+perm_write = { fg = "#fdba57" }
 perm_exec = { fg = "#ffb4ab" }
-perm_read = { fg = "#a06800" }
-perm_sep = { fg = "#e80b05" }
+perm_read = { fg = "#9d6700" }
+perm_sep = { fg = "#e60604" }
 
 # : ]]]
 
@@ -56,7 +56,7 @@ normal_alt  = { bg = "#5f3f3a", fg = "#e9bcb5" }
 select_main = { bg = "#ffb4a8", fg = "#690000", bold = true }
 select_alt  = { bg = "#5f3f3a", fg = "#e9bcb5" }
 
-unset_main = { bg = "#ffb956", fg = "#462b00", bold = true }
+unset_main = { bg = "#fdba57", fg = "#452b00", bold = true }
 unset_alt  = { bg = "#5f3f3a", fg = "#e9bcb5" }
 
 # : ]]]
@@ -96,7 +96,7 @@ border = { fg = "#ffb4a8", bg = "#690000" }
 [tasks]
 border = { fg = "#ffb4a8" }
 title = {}
-hovered = { fg = "#a06800", underline = true }
+hovered = { fg = "#9d6700", underline = true }
 
 # : ]]]
 
@@ -139,7 +139,7 @@ footer = { fg = "#690000", bg = "#ffb4a8" }
 # : Notify [[[
 
 [notify]
-title_info = { fg = "#ffb956" }
+title_info = { fg = "#fdba57" }
 title_warn = { fg = "#ffb4a8" }
 title_error = { fg = "#ffb4ab" }
 
@@ -155,13 +155,13 @@ rules = [
     { mime = "image/*", fg = "#ffb4a8" },
 
     # Media
-    { mime = "{audio,video}/*", fg = "#ffb956" },
+    { mime = "{audio,video}/*", fg = "#fdba57" },
 
     # Archives
     { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#ffb4a8" },
 
     # Documents
-    { mime = "application/{pdf,doc,rtf}", fg = "#ffb956" },
+    { mime = "application/{pdf,doc,rtf}", fg = "#fdba57" },
 
     # Special files
     { mime = "*", is = "orphan", fg = "#ffdad6", bg = "#93000a" },

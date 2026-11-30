@@ -125,7 +125,7 @@ eval "$(fzf --bash)"
 eval "$(zoxide init --cmd cd bash)"
 alias fan="echo 2 | sudo tee /sys/devices/platform/asus-nb-wmi/throttle_thermal_policy"
 alias cmatrix="cmatrix -sB -u 10 -C red"
-alias update="sudo apt update && sudo apt upgrade -y"
+alias c="clear"
 
 apply_dotfiles() {
   pushd ~/.dotfiles
@@ -133,5 +133,5 @@ apply_dotfiles() {
   popd
 }
 
-alias dot='apply_dotfiles'
-alias lg='lazygit'
+alias dot="apply_dotfiles"
+alias lg="lazygit"

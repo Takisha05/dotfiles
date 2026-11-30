@@ -1,5 +1,5 @@
 format = """
-╭─ $directory $git_branch $cpp$c$python$lua$rust$nodejs$java
+╭ $directory $git_branch $cpp$c$python$lua$rust$nodejs$java
 ╰$username@$hostname $character"""
 
 add_newline = false
@@ -50,7 +50,7 @@ use_logical_path = false
 truncate_to_repo = false
 
 [character]
-format = "[󰜥](red) "
+format = "[\u2192](red) "
 
 [git_branch]
 symbol = " "

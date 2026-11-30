@@ -332,7 +332,7 @@ window-rule {
     // This app-id regular expression will work for both:
     // - host Firefox (app-id is "firefox")
     // - Flatpak Firefox (app-id is "org.mozilla.firefox")
-    match app-id=r#"brave$"# title="^Picture-in-Picture$"
+    match app-id=r#"brave-origin$"# title="^Picture-in-Picture$"
     open-floating true
 }
 
@@ -340,7 +340,7 @@ window-rule {
     // This app-id regular expression will work for both:
     // - host Firefox (app-id is "firefox")
     // - Flatpak Firefox (app-id is "org.mozilla.firefox")
-    match app-id=r#"brave$"#
+    match app-id=r#"brave-origin$"#
     open-maximized true
 }
 
@@ -382,10 +382,11 @@ binds {
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+T hotkey-overlay-title="Open a Terminal: wezterm" { spawn "wezterm"; }
     Mod+D hotkey-overlay-title="Run an Application: noctalia launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
-    Mod+B hotkey-overlay-title="Open Brave browser" { spawn "brave"; }
+    Mod+B hotkey-overlay-title="Open Brave browser" { spawn "brave-origin"; }
     Mod+Y hotkey-overlay-title="Open yazi" {spawn-sh "wezterm -e yazi"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: noctalia lockscreen" { spawn-sh "loginctl lock-session"; }
     Ctrl+Shift+Escape { spawn-sh "wezterm -e btop"; }
+    Mod+S hotkey-overlay-title="Open noctalia settings" { spawn-sh "noctalia msg settings-toggle"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.
@@ -403,7 +404,7 @@ binds {
 
     // Example media keys mapping using playerctl.
     // This will work with any MPRIS-enabled media player.
-    XF86AudioPlay        allow-when-locked=true { spawn-sh "playerctl play-pause"; }
+    XF86TouchpadToggle        allow-when-locked=true { spawn-sh "playerctl play-pause"; }
     XF86AudioStop        allow-when-locked=true { spawn-sh "playerctl stop"; }
     XF86AudioPrev        allow-when-locked=true { spawn-sh "playerctl previous"; }
     XF86AudioNext        allow-when-locked=true { spawn-sh "playerctl next"; }
@@ -651,3 +652,4 @@ binds {
     // moving the mouse or pressing any other key.
     Mod+Shift+P { power-off-monitors; }
 }
+
