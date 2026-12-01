@@ -25,8 +25,8 @@ files = ["noctalia.toml"]
 # https://docs.noctalia.dev/umbriel/configuration/#general
 #
 [general]
- autostart = ["noctalia"]
- xwayland = true
+autostart = ["noctalia"]
+xwayland = true
 show_cheatsheet = false
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
 # xwayland_native_resolution = true
@@ -169,7 +169,7 @@ radius = 3
 natural_scroll = true
 
 [input.mouse]
-natural_scroll = true   
+natural_scroll = false
 
 #
 [input.keyboard]
@@ -219,7 +219,8 @@ options="caps:swapescape"
 "Print" = "spawn noctalia msg screenshot-region"
 "Shift+Print" = "spawn noctalia msg screenshot-window"
 "Ctrl+Print" = "spawn noctalia msg screenshot-fullscreen"
-"Alt+Print" = "spawn noctalia msg screenshot-annotate"   
+"Alt+Print" = "spawn noctalia msg screenshot-annotate"
+"Mod+Shift+Return" = "spawn noctalia msg panel-toggle session"
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.
 # https://docs.noctalia.dev/noctalia/compositor-settings/umbriel
