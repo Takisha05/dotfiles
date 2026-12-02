@@ -2,6 +2,8 @@ if status is-interactive
     # Commands to run in interactive sessions can go here
     set -g fish_greeting
 
+    fish_config theme choose tuf-red
+
     # Vi key bindings
     fish_vi_key_bindings
     bind -M insert \cl clear-screen
@@ -31,6 +33,7 @@ if status is-interactive
         keychain --noask -q --eval id_ed25519 | source
     end
 end
+
 function apply_dotfiles
     pushd ~/.dotfiles
     stow .

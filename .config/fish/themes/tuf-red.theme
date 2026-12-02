@@ -1,0 +1,34 @@
+# name: 'TUF Red'
+# preferred_background: 1a0000
+
+fish_color_normal F2D6D6
+fish_color_command FF2A2A
+fish_color_keyword FF6B3D
+fish_color_quote FFB000
+fish_color_redirection FF9A9A
+fish_color_end FF6B3D
+fish_color_error E4002B --bold
+fish_color_param D9A5A5
+fish_color_option FF9A9A
+fish_color_comment 8A5A5E --italics
+fish_color_selection --background=5A1A1A
+fish_color_operator FF6B3D
+fish_color_escape FF9A9A
+fish_color_autosuggestion 8A5A5E
+fish_color_cwd FF5C5C
+fish_color_cwd_root E4002B
+fish_color_user FF5C5C
+fish_color_host D9A5A5
+fish_color_host_remote FFB000
+fish_color_cancel FF9A9A
+fish_color_search_match --background=5A1A1A
+fish_color_valid_path --underline
+
+fish_pager_color_progress 8A5A5E
+fish_pager_color_prefix FF2A2A --bold
+fish_pager_color_completion F2D6D6
+fish_pager_color_description 8A5A5E
+fish_pager_color_selected_background --background=5A1A1A
+fish_pager_color_selected_prefix FF2A2A --bold
+fish_pager_color_selected_completion F2D6D6
+fish_pager_color_selected_description D9A5A5
