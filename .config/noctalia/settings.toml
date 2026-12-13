@@ -264,5 +264,5 @@ hide_passive = false
 active_pill_size = 1.0
 anchor = true
 focused_color = "primary_container"
-interactive = false
+interactive = true
 show_icons = false
