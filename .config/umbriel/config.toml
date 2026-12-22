@@ -384,6 +384,14 @@ default_position = { x = 0, y = 0, anchor = "bottom_right" }
 default_focused = false
 default_pinned = true
 
+[[window_rule]]
+match.app_id = "brave-origin"
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "com.stremio.Stremio"
+default_maximize = true
+
 # Keep game menus inside their window; a focus or workspace keybind releases the pointer.
 # [[window_rule]]
 # match.app_id = "^steam_app_.*$"
@@ -496,7 +504,7 @@ blur_optimized = false
 # Animation: https://docs.noctalia.dev/umbriel/animation/
 [hot_corners.top_left]
 enabled = true
-delay_ms = 500
+delay_ms = 200
 action = "overview-open"
 
 [overview]
